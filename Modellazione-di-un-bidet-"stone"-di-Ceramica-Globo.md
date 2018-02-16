@@ -22,7 +22,7 @@ il passaggio successivo consiste nel modellare la parte scavata inferiore del no
 
 ![](https://github.com/marcomuolo/labmod17_ex3/blob/master/img/tutorial/870757_TUTORIALEXE3%20(6).png)
 
-risultato con il turbosmooth applicato
+risultato con il turbosmooth applicato dopo aver applicato un crease uguale a 1 su alcuni bordi
 
 ![](https://github.com/marcomuolo/labmod17_ex3/blob/master/img/tutorial/870757_TUTORIALEXE3%20(7).png)
 
