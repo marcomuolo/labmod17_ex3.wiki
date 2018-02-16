@@ -2,7 +2,7 @@ Per ottenere un modello 3D di un bidet "stone" di Ceramica Globo partiamo con la
 
 ![](https://github.com/marcomuolo/labmod17_ex3/blob/master/img/tutorial/870757_TUTORIALEXE3%20(1).png)
 
-successivamente dopo aver applicato i loop necessari si utilizza il comando extrude per bucare il bidet, successivamente viene utilizzato il comando swift loop per creare appunto dei loop di supporto ed eventualmente il comando crease se alcuni bordi non dovessero risultare corretti in quanto rotondità (questi due comandi verranno utilizzati constantemente durante tutta la modellazione del bidet) 
+successivamente dopo aver applicato i loop necessari si utilizza il comando extrude per bucare il bidet, successivamente viene utilizzato il comando swift loop per creare appunto dei loop di supporto ed eventualmente il comando crease se alcuni bordi non dovessero risultare corretti in quanto rotondità (questi due comandi verranno utilizzati constantemente durante tutta la modellazione del bidet per correggere eventuali imperfezioni) 
 
 ![](https://github.com/marcomuolo/labmod17_ex3/blob/master/img/tutorial/870757_TUTORIALEXE3%20(2).png)
 
